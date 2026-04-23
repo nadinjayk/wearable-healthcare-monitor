@@ -1,0 +1,15 @@
+display/frontend/node_modules/
+display/frontend/dist/
+display/frontend/.env.local
+
+display/backend/__pycache__/
+display/logs/
+
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+.vscode/
+.DS_Store
+Thumbs.db
